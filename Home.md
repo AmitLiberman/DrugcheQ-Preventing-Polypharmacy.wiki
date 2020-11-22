@@ -1,5 +1,5 @@
 ## Introduction
-**Polypharmacy ** is the concurrent use of multiple medications by a patient.
+**Polypharmacy** is the concurrent use of multiple medications by a patient.
 This condition is most common in older age groups and it is estimated that 90-30 percent of people in old age are treated with multiple medications.
 One of the problems with multiple medications is that **many times patients are harmed because of medication mismatches**, interactions between drugs, and side effects.
 ## The Problem
